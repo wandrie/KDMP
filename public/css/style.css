@@ -1,0 +1,178 @@
+/* --- GLOBAL & DASHBOARD STYLES --- */
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: #2c3e50;
+    color: white;
+}
+
+.sidebar a {
+    color: #b0b8c1;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background: #34495e;
+    color: white;
+    border-left: 4px solid #3498db;
+}
+
+.card-stat {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-primary-custom {
+    background-color: #3498db;
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #2980b9;
+}
+
+img {
+    max-width: 30px;
+    height: auto;
+}
+
+.login-page {
+    background-color: #f8f9fa;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-img {
+    width: 40px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-card .card-header {
+    background: #fff;
+    border-bottom: none;
+    padding: 30px 20px 10px;
+    text-align: center;
+}
+
+.logo-img {
+    width: 80px;
+    max-width: 80px !important;
+    margin-bottom: 15px;
+}
+
+/* --- LOGIN FORM INPUTS & BUTTONS --- */
+.login-page .form-control {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #dce1e7;
+    background-color: #fdfdfd;
+    transition: all 0.3s ease;
+}
+
+/* Efek saat input diklik (focus) */
+.login-page .form-control:focus {
+    background-color: #fff;
+    border-color: #3498db;
+    box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.15);
+    outline: 0;
+}
+
+/* Icon di dalam input-group */
+.login-page .input-group-text {
+    background-color: #f8f9fa;
+    border: 1px solid #dce1e7;
+    border-right: none;
+    color: #95a5a6;
+    border-radius: 8px 0 0 8px;
+}
+
+.login-page .input-group .form-control {
+    border-radius: 0 8px 8px 0;
+}
+
+/* Tombol Submit Login */
+.login-page .btn-login {
+    background-color: #3498db;
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.login-page .btn-login:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.login-page .btn-login:active {
+    transform: translateY(0);
+}
+
+/* Label form */
+.login-page .form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 8px;
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+}
+@media (max-width: 576px) {
+    .login-card {
+        padding: 15px;
+    }
+}
+.email-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3498db;
+}
+.password-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3498db;
+}
+
+/* Footer styling */
+footer {
+    width: 100%;
+    background-color: #ffffff;
+    z-index: 10;
+}
